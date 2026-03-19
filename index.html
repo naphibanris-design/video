@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Video Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎬 My Video Player</h1>
+            <p>Upload and watch your own videos</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <div class="upload-box">
+                    <input type="file" id="videoInput" accept="video/*">
+                    <label for="videoInput" class="upload-label">
+                        <span>📁 Choose Video</span>
+                    </label>
+                    <button id="uploadBtn" class="upload-btn">Load Video</button>
+                </div>
+            </section>
+
+            <section class="player-section">
+                <div class="video-player">
+                    <video id="videoPlayer" controls>
+                        <source src="" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-info">
+                    <p id="currentVideoName">No video selected</p>
+                </div>
+            </section>
+
+            <section class="playlist-section">
+                <h2>📋 Playlist</h2>
+                <div id="playlist" class="playlist">
+                    <p class="empty-playlist">No videos uploaded yet</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 My Video Player. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
